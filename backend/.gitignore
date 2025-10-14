@@ -1,0 +1,10 @@
+# Node
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+
+# Python (if you later use FastAPI)
+__pycache__/
+*.pyc
