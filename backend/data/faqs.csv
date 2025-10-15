@@ -1,0 +1,11 @@
+id,question,answer,tags
+1,How do I reset my password?,Click "Forgot password" on the login page and follow instructions.,account
+2,How can I contact support?,Email support@example.com or call 1800-123-456.,support
+3,What are your working hours?,We operate Monday to Friday, 9 AM to 6 PM.,general
+4,How do I track my order?,Go to "My Orders" in your account dashboard.,orders
+5,Can I change my delivery address?,Yes, you can update it in your account settings before the order ships.,orders
+6,What payment methods do you accept?,We accept Credit/Debit cards, UPI, and PayPal.,billing
+7,How do I cancel my subscription?,Go to "My Account" → "Subscriptions" → select "Cancel".,account
+8,Where can I find the user manual?,Download the user manual from the "Resources" section on our website.,general
+9,Do you offer international shipping?,Yes, international shipping is available for selected countries.,orders
+10,How do I update my email address?,Go to "My Account" → "Profile" → update your email and save.,account
